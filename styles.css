@@ -2,7 +2,7 @@ body{
     background-color: white;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     text-align: center;
-    margin: 0;
+
 }
 
 header{
@@ -13,7 +13,7 @@ header{
 .foto{
     background-color: white;
     width: 220px;
-    margin: 0 auto;
+    margin: auto;
     padding: 15px;
     border-radius: 15px;
 }
